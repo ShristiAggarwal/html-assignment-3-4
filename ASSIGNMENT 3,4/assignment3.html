@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>My Portfolio</title>
+<style>
+  /* General reset and font */
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f6f6f6;
+    color: #333;
+  }
+
+  /* Header */
+  header {
+    background-color: #0046d5;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+  }
+  header h1 {
+    font-size: 1.3rem;
+    margin: 0;
+  }
+  nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 0.9rem;
+  }
+  nav a:hover {
+    text-decoration: underline;
+  }
+
+  /* Main container */
+  main {
+    width: 90%;
+    max-width: 900px;
+    margin: 25px auto 60px auto;
+    background-color: #eee;
+    padding: 20px 30px 40px 30px;
+    border-radius: 4px;
+  }
+
+  /* Introduction Section */
+  .intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+  }
+  .intro-text {
+    max-width: 65%;
+  }
+  .intro-text h2 {
+    font-size: 1.8rem;
+    margin: 0;
+  }
+  .intro-text h3 {
+    font-size: 2.4rem;
+    margin: 5px 0 12px 0;
+    color: #ff6c4b;
+  }
+  .intro-text p {
+    margin: 0;
+    font-size: 0.9rem;
+    font-weight: 500;
+  }
+  .profile-pic {
+    width: 130px;
+    height: 130px;
+    background-color: #c9dbf8;
+    border-radius: 50%;
+    
+    background-size: 70% 70%;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  /* About Me */
+  .about {
+    margin-bottom: 25px;
+  }
+  .about h3 {
+    margin-bottom: 8px;
+  }
+  .about p {
+    font-size: 0.85rem;
+    line-height: 1.3rem;
+  }
+
+  /* Skills Section */
+  .skills {
+    margin-bottom: 25px;
+  }
+  .skills h3 {
+    margin-bottom: 12px;
+  }
+  .skill-boxes {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+  .skill {
+    background-color: #0046d5;
+    color: white;
+    padding: 10px 0;
+    flex: 1 1 140px;
+    text-align: center;
+    border-radius: 3px;
+    font-weight: 600;
+  }
+  .skill span {
+    display: block;
+    font-weight: 400;
+    font-size: 0.8rem;
+    margin-top: 6px;
+  }
+
+  /* Projects Section */
+  .projects {
+    margin-bottom: 25px;
+  }
+  .projects h3 {
+    margin-bottom: 12px;
+  }
+  .project-box {
+    background: white;
+    box-shadow: 0 0 4px #ccc;
+    border-radius: 5px;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    font-size: 0.8rem;
+    color: #555;
+  }
+  .project-title {
+    text-align: center;
+    font-weight: 600;
+  }
+
+  /* Contact Section */
+  .contact {
+    margin-bottom: 25px;
+  }
+  .contact h3 {
+    margin-bottom: 12px;
+  }
+  form {
+    background: white;
+    padding: 20px;
+    max-width: 320px;
+    border-radius: 6px;
+    box-shadow: 0 0 4px #ccc;
+  }
+  form label {
+    display: block;
+    font-size: 0.8rem;
+    margin-bottom: 3px;
+    font-weight: 600;
+  }
+  form input[type="text"],
+  form input[type="email"],
+  form textarea {
+    width: 100%;
+    padding: 7px 10px;
+    margin-bottom: 12px;
+    border: 1px solid #aaa;
+    border-radius: 3px;
+    font-size: 0.9rem;
+  }
+  form textarea {
+    resize: vertical;
+    min-height: 70px;
+  }
+  form button {
+    background-color: #0046d5;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-weight: 600;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 1rem;
+  }
+  form button:hover {
+    background-color: #0033a6;
+  }
+
+  /* Footer */
+  footer {
+    background-color: #0046d5;
+    color: white;
+    text-align: center;
+    padding: 9px 10px;
+    position: relative;
+    font-size: 0.85rem;
+  }
+  .back-to-top {
+    position: absolute;
+    right: 10px;
+    top: 6px;
+    background-color: #0033a6;
+    border: none;
+    color: white;
+    padding: 5px 8px;
+    border-radius: 3px;
+    font-size: 0.8rem;
+    cursor: pointer;
+  }
+  .back-to-top:hover {
+    background-color: #00207b;
+  }
+
+  /* Responsive small devices */
+  @media (max-width: 600px) {
+    .intro {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .intro-text {
+      max-width: 100%;
+      margin-bottom: 15px;
+    }
+    nav a {
+      margin-left: 12px;
+      font-size: 0.8rem;
+    }
+    form {
+      max-width: 100%;
+    }
+    .skill-boxes {
+      flex-direction: column;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>My Portfolio</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="intro" id="about">
+    <div class="intro-text">
+      <h2>Hi, I am</h2>
+      <h3>Full Stack Developer</h3>
+      <p>Building modern web application</p>
+    </div>
+    
+  </section>
+
+  <section class="about">
+    <h3>About Me</h3>
+    <p>
+      Hello! My name is shristi aggarwal, and I am a self-learning student web developer. This is my first portfolio website where I showcase my passion for creating interactive and responsive web pages.
+      I am a student at KRMU pursuing a BCA degree, and I am deeply interested in technology and coding. I love exploring new skills every day, and I always aim to improve my knowledge in the field of web development.
+      With a hardworking and consistent mindset, I am determined to grow as a developer and build creative projects that make a real impact.
+    </p>
+  </section>
+
+  <section class="skills" id="skills">
+    <h3>My Skills</h3>
+    <div class="skill-boxes">
+      <div class="skill">
+        HTML <span>Beginner</span>
+      </div>
+      <div class="skill">
+        CSS <span>Beginner</span>
+      </div>
+      <div class="skill">
+        JavaScript <span>Learning</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects" id="projects">
+    <h3>My Projects</h3>
+    <div class="project-box">
+      <div class="project-title">Project 1</div>
+      <p>A simple HTML & CSS webpage</p>
+    </div>
+    <div class="project-box">
+      <div class="project-title">Project 2</div>
+      <p>Another awesome mini project</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h3>Contact Me</h3>
+    <form>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Enter your name" required />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required />
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" placeholder="Write your message" required></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  © 2025 John Doe. All rights reserved.
+  <button class="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'});">↑ Back to Top</button>
+</footer>
+
+</body>
+</html>
